@@ -1,0 +1,9 @@
+public/videos/
+public/thumbnails/
+public/uploads/
+public/avatars/
+dist/
+server/streamflow.db
+node_modules/
+.env.local
+public/chat-backgrounds/
